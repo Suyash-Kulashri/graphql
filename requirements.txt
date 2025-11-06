@@ -1,0 +1,16 @@
+streamlit
+langchain
+langchain-openai
+langchain-community
+langchain-text-splitters
+pymilvus
+neo4j
+pypdf
+python-dotenv
+bcrypt
+requests
+tiktoken
+faiss-cpu
+cryptography>=3.1
+PyMuPDF
+Pillow
